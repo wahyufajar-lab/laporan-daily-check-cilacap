@@ -12,41 +12,42 @@
 
     body {
       margin: 0;
-      padding: 20px;
+      padding: 16px;
       background-color: #f4f6f9;
       color: #222;
     }
 
     .toolbar {
       max-width: 297mm;
-      margin: 0 auto 15px auto;
+      margin: 0 auto 12px auto;
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       background: #fff;
-      padding: 12px 16px;
+      padding: 10px 14px;
       border-radius: 8px;
       box-shadow: 0 2px 6px rgba(0,0,0,0.08);
     }
 
     .toolbar-buttons {
       display: flex;
-      gap: 8px;
+      gap: 6px;
       flex-wrap: wrap;
     }
 
     button, .btn-label {
-      padding: 8px 14px;
+      padding: 7px 12px;
       border: none;
       border-radius: 5px;
       cursor: pointer;
-      font-size: 13px;
+      font-size: 12px;
       font-weight: bold;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
+      white-space: nowrap;
     }
 
     .btn-primary { background-color: #0d6efd; color: #fff; }
@@ -54,14 +55,13 @@
     .btn-warning { background-color: #fd7e14; color: #fff; }
     .btn-danger { background-color: #dc3545; color: #fff; }
     .btn-secondary { background-color: #6c757d; color: #fff; }
-    .btn-sm { padding: 4px 7px; font-size: 10.5px; }
+    .btn-sm { padding: 3px 7px; font-size: 10px; }
 
     .paper {
       max-width: 297mm;
-      min-height: 210mm;
       margin: 0 auto;
       background: #fff;
-      padding: 12mm;
+      padding: 10mm;
       box-shadow: 0 4px 12px rgba(0,0,0,0.1);
     }
 
@@ -70,14 +70,14 @@
       justify-content: space-between;
       align-items: center;
       border-bottom: 3px solid #003366;
-      padding-bottom: 10px;
-      margin-bottom: 14px;
-      gap: 12px;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      gap: 10px;
     }
 
     .logo-slot {
-      width: 145px;
-      min-height: 54px;
+      width: 140px;
+      min-height: 48px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -86,7 +86,7 @@
 
     .logo-slot img {
       max-width: 100%;
-      max-height: 56px;
+      max-height: 50px;
       object-fit: contain;
       display: block;
     }
@@ -95,7 +95,6 @@
       font-weight: 800;
       font-size: 20px;
       color: #0056b3;
-      letter-spacing: 0.4px;
     }
 
     .logo-fallback-pertamina {
@@ -106,34 +105,41 @@
       color: #d90429;
     }
 
-    .title-center { text-align: center; flex: 1; padding: 0 8px; }
-    .title-center h1 { font-size: 16px; margin: 0 0 4px 0; color: #111; }
-    .title-center p { font-size: 11px; margin: 0; color: #444; }
+    .title-center { text-align: center; flex: 1; padding: 0 6px; }
+    .title-center h1 { font-size: 15px; margin: 0 0 3px 0; color: #111; }
+    .title-center p { font-size: 10.5px; margin: 0; color: #444; }
 
     .info-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      margin-bottom: 14px;
-      font-size: 12px;
+      gap: 10px;
+      margin-bottom: 8px;
+      font-size: 11px;
     }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 11px;
+      font-size: 10.5px;
+      table-layout: fixed;
     }
 
     th, td {
       border: 1px solid #333;
-      padding: 5px 6px;
+      padding: 4px 4px;
       text-align: center;
       vertical-align: middle;
-      overflow-wrap: anywhere;
-      word-break: break-word;
+      word-break: normal;
+      overflow-wrap: break-word;
     }
 
-    th { background-color: #e9ecef; font-weight: bold; }
+    th {
+      background-color: #e9ecef;
+      font-weight: bold;
+      font-size: 9.5px;
+      line-height: 1.2;
+    }
+
     .text-left { text-align: left; }
 
     input[type="text"],
@@ -142,56 +148,66 @@
     select,
     textarea {
       width: 100%;
-      padding: 4px;
+      padding: 3px 4px;
       border: 1px solid #ccc;
       border-radius: 3px;
-      font-size: 11px;
+      font-size: 10.5px;
       font-family: inherit;
       resize: none;
     }
 
+    select {
+      padding: 3px 2px;
+      font-size: 10px;
+    }
+
     .transportir-input {
-      min-height: 36px;
-      line-height: 1.3;
       text-align: left;
+      font-size: 10px;
     }
 
     .summary-table td:first-child {
       font-weight: bold;
       background-color: #f8f9fa;
-      width: 55%;
+      width: 56%;
       text-align: left;
     }
 
-    .evident-cell { min-width: 220px; }
+    /* Kolom EVIDENT dikunci agar selalu 5 foto sejajar 1 baris di dalam sel */
+    .evident-cell {
+      overflow: hidden;
+      padding: 3px 4px;
+    }
 
     .evident-actions {
       display: flex;
       gap: 4px;
       justify-content: center;
-      flex-wrap: nowrap;
-      margin-bottom: 4px;
+      align-items: center;
+      margin-bottom: 3px;
+    }
+
+    .evident-counter {
+      font-size: 9.5px;
+      color: #555;
+      font-weight: bold;
     }
 
     .evident-thumbs {
-      display: flex;
-      flex-direction: row;
-      flex-wrap: nowrap;
-      gap: 4px;
-      justify-content: flex-start;
-      align-items: center;
-      overflow-x: auto;
-      padding-bottom: 2px;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 3px;
+      width: 100%;
     }
 
     .evident-item {
       position: relative;
-      flex: 0 0 auto;
-      width: 62px;
-      height: 46px;
+      width: 100%;
+      height: 38px;
       border: 1px solid #999;
       border-radius: 2px;
       overflow: hidden;
+      background: #f1f3f5;
     }
 
     .evident-item img {
@@ -205,11 +221,11 @@
       position: absolute;
       top: 0;
       right: 0;
-      width: 15px;
-      height: 15px;
+      width: 13px;
+      height: 13px;
       padding: 0;
-      font-size: 10px;
-      line-height: 15px;
+      font-size: 9px;
+      line-height: 13px;
       background: rgba(220,53,69,0.92);
       color: #fff;
       border: none;
@@ -217,20 +233,21 @@
     }
 
     .signature-section {
-      margin-top: 24px;
+      margin-top: 14px;
       display: flex;
       justify-content: space-between;
-      font-size: 12px;
+      font-size: 11px;
       text-align: center;
       page-break-inside: avoid;
     }
 
-    .sig-box { width: 42%; }
-    .sig-pad-wrapper { margin: 6px auto; width: 100%; max-width: 260px; }
+    .sig-box { width: 38%; }
+    .sig-role { margin-bottom: 4px; }
+    .sig-pad-wrapper { margin: 4px auto; width: 100%; max-width: 230px; }
 
     canvas.sig-pad {
       width: 100%;
-      height: 85px;
+      height: 68px;
       border: 1px dashed #999;
       background-color: #fcfcfc;
       border-radius: 4px;
@@ -242,6 +259,7 @@
     .sig-name { font-weight: bold; text-decoration: underline; }
     .save-status { font-size: 11px; color: #198754; margin-left: 8px; }
 
+    /* Modal Preview Landscape */
     .preview-modal {
       display: none;
       position: fixed;
@@ -249,30 +267,31 @@
       background: rgba(0, 0, 0, 0.72);
       z-index: 9999;
       overflow-y: auto;
-      padding: 20px;
+      padding: 16px;
     }
 
     .preview-modal.open { display: block; }
 
     .preview-bar {
       max-width: 297mm;
-      margin: 0 auto 12px auto;
+      margin: 0 auto 10px auto;
       background: #212529;
       color: #fff;
-      padding: 12px 16px;
+      padding: 10px 14px;
       border-radius: 8px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
+      font-size: 12px;
     }
 
     .preview-sheet {
       max-width: 297mm;
       margin: 0 auto;
       background: #fff;
-      padding: 10mm;
+      padding: 6mm;
       box-shadow: 0 8px 28px rgba(0,0,0,0.35);
     }
 
@@ -282,31 +301,16 @@
       display: none !important;
     }
 
+    .preview-sheet table { font-size: 9.5px; }
+    .preview-sheet th, .preview-sheet td { padding: 3px 3px; }
     .preview-sheet .evident-thumbs {
-      overflow: visible;
-      flex-wrap: nowrap;
-      justify-content: center;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 2px;
     }
-
-    .preview-sheet .evident-item {
-      width: 52px;
-      height: 40px;
-    }
-
-    .preview-sheet .print-text {
-      white-space: pre-wrap;
-      overflow-wrap: anywhere;
-      word-break: break-word;
-      text-align: left;
-    }
-
-    .preview-sheet .sig-img {
-      max-width: 240px;
-      height: 80px;
-      object-fit: contain;
-      display: block;
-      margin: 6px auto;
-    }
+    .preview-sheet .evident-item { height: 34px; }
+    .preview-sheet .print-text { white-space: pre-wrap; word-break: break-word; text-align: left; }
+    .preview-sheet .sig-img { max-width: 210px; height: 60px; object-fit: contain; display: block; margin: 4px auto; }
+    .preview-sheet .signature-section { margin-top: 10px; font-size: 10.5px; }
 
     @media print {
       body > :not(#previewModal) { display: none !important; }
@@ -319,22 +323,44 @@
       .preview-bar { display: none !important; }
       .preview-sheet {
         box-shadow: none;
-        padding: 4mm;
+        padding: 2mm;
         width: 100%;
         max-width: 100%;
       }
+      .preview-sheet tr { page-break-inside: avoid; }
       @page {
         size: A4 landscape;
-        margin: 8mm;
+        margin: 5mm;
       }
     }
   </style>
 </head>
 <body>
 
+  <datalist id="transportirList">
+    <option value="PT BAKTI BUNGA ANANDA"></option>
+    <option value="PT BANYUMAS MAKMUR ARTIKANA GASINDO"></option>
+    <option value="PT CAHAYA ANDHIKA TAMARA"></option>
+    <option value="PT CAPITALREALM INDONESIA"></option>
+    <option value="PT FAMON AWAL BROS SEJAHTERA"></option>
+    <option value="PT GILANG PERSADA"></option>
+    <option value="PT HANS GAS BERSAMA"></option>
+    <option value="PT INSAN MULIA ENERGI"></option>
+    <option value="PT KARYA MANDIRI SEJAHTERA UTAMA"></option>
+    <option value="PT LESTARI PELITA GRAHA"></option>
+    <option value="PT MURNI MAKMUR SEJAHTERA"></option>
+    <option value="PT NARADA AGUNGNUGRAHA"></option>
+    <option value="PT NISIHA BIRU ABADI"></option>
+    <option value="PT PRIMA PRIBADI MANUNGGAL"></option>
+    <option value="PT SPEKTRA ABADI"></option>
+    <option value="PT TRANS MIGASINDO"></option>
+    <option value="PT WAHIDA ARTA GUNA LESTARI"></option>
+    <option value="PT ZAKARIA ADI KARYA"></option>
+  </datalist>
+
   <div class="toolbar">
     <div>
-      <strong>Daily Check Report Generator (Landscape)</strong>
+      <strong>Daily Check Report Generator (Landscape - 5 Foto Evident / Baris)</strong>
       <span class="save-status" id="saveStatus"></span>
     </div>
     <div class="toolbar-buttons">
@@ -355,7 +381,7 @@
 
   <div class="paper" id="sourcePaper">
     <div class="header-box">
-      <div class="logo-slot" id="slotMcEasy">
+      <div class="logo-slot">
         <img id="logoMcEasyImg" alt="Logo McEasy" style="display:none;">
         <span class="logo-fallback-mceasy" id="logoMcEasyFallback">McEasy</span>
       </div>
@@ -364,7 +390,7 @@
         <p>Pelaksanaan Pemeriksaan Kondisi Perangkat (Fungsional, Kondisi Fisik, Jaringan Akses)</p>
         <p><strong>INTEGRATED TERMINAL CILACAP LPG</strong></p>
       </div>
-      <div class="logo-slot" id="slotPertamina">
+      <div class="logo-slot">
         <img id="logoPertaminaImg" alt="Logo Pertamina Patra Logistik" style="display:none;">
         <div class="logo-fallback-pertamina" id="logoPertaminaFallback">PERTAMINA<br>PATRA LOGISTIK</div>
       </div>
@@ -402,11 +428,11 @@
       </table>
     </div>
 
-    <table style="margin-bottom: 14px;">
+    <table style="margin-bottom: 8px;">
       <tr>
-        <th style="width: 16%; text-align: left;">CATATAN / NOTE</th>
+        <th style="width: 15%; text-align: left;">CATATAN / NOTE</th>
         <td class="text-left">
-          <textarea id="catatan" rows="2" placeholder="Tuliskan catatan pemeriksaan..." oninput="autoResize(this); saveData();">Dari semua unit yang diperiksa, kondisi perangkat dalam keadaan baik</textarea>
+          <textarea id="catatan" rows="1" placeholder="Tuliskan catatan pemeriksaan..." oninput="autoResize(this); saveData();">Dari semua unit yang diperiksa, kondisi perangkat dalam keadaan baik</textarea>
         </td>
       </tr>
     </table>
@@ -415,19 +441,19 @@
       <thead>
         <tr>
           <th rowspan="2" style="width: 3.5%;">NO</th>
-          <th rowspan="2" style="width: 9.5%;">NOPOL</th>
-          <th rowspan="2" style="width: 21%;">TRANSPORTIR</th>
+          <th rowspan="2" style="width: 9%;">NOPOL</th>
+          <th rowspan="2" style="width: 16.5%;">TRANSPORTIR</th>
           <th colspan="6">POINT PENGECEKAN</th>
-          <th rowspan="2" style="width: 23%;">EVIDENT</th>
-          <th rowspan="2" class="no-print" style="width: 5%;">AKSI</th>
+          <th rowspan="2" style="width: 27%;">EVIDENT (MAKS. 5 FOTO)</th>
+          <th rowspan="2" class="no-print" style="width: 5.5%;">AKSI</th>
         </tr>
         <tr>
-          <th style="width: 6%;">HARDWARE</th>
-          <th style="width: 7%;">JALUR<br>PERKABELAN</th>
-          <th style="width: 5.5%;">SIM<br>CARD</th>
-          <th style="width: 5.5%;">SIGNAL</th>
-          <th style="width: 6.5%;">DATA<br>INTERNET</th>
-          <th style="width: 6.5%;">SOFTWARE</th>
+          <th style="width: 6.5%;">HARDWARE</th>
+          <th style="width: 7.5%;">JALUR<br>PERKABELAN</th>
+          <th style="width: 5.8%;">SIM CARD</th>
+          <th style="width: 5.8%;">SIGNAL</th>
+          <th style="width: 6.2%;">DATA<br>INTERNET</th>
+          <th style="width: 6.7%;">SOFTWARE</th>
         </tr>
       </thead>
       <tbody id="tableBody"></tbody>
@@ -435,21 +461,19 @@
 
     <div class="signature-section">
       <div class="sig-box">
-        <div>Di laporkan oleh,</div>
-        <div>Teknisi McEasy</div>
+        <div class="sig-role">Di laporkan oleh,<br>Teknisi McEasy</div>
         <div class="sig-pad-wrapper">
           <canvas id="sigPadPetugas" class="sig-pad"></canvas>
-          <button type="button" class="btn-secondary btn-sm no-print" style="margin-top:4px;" onclick="clearSignature('sigPadPetugas')">Hapus TTD</button>
+          <button type="button" class="btn-secondary btn-sm no-print" style="margin-top:3px;" onclick="clearSignature('sigPadPetugas')">Hapus TTD</button>
         </div>
         <div class="sig-name" id="sigPetugas">Egy Risdianto</div>
       </div>
 
       <div class="sig-box">
-        <div>Mengetahui,</div>
-        <div>Lead Of Site Fleet Safety LPG IT Cilacap</div>
+        <div class="sig-role">Mengetahui,<br>Lead Of Site Fleet Safety LPG IT Cilacap</div>
         <div class="sig-pad-wrapper">
           <canvas id="sigPadLead" class="sig-pad"></canvas>
-          <button type="button" class="btn-secondary btn-sm no-print" style="margin-top:4px;" onclick="clearSignature('sigPadLead')">Hapus TTD</button>
+          <button type="button" class="btn-secondary btn-sm no-print" style="margin-top:3px;" onclick="clearSignature('sigPadLead')">Hapus TTD</button>
         </div>
         <div class="sig-name">
           <input type="text" id="leadName" value="Yudistira Indraprasta" style="text-align: center; font-weight: bold; text-decoration: underline; width: 85%;" oninput="saveData()">
@@ -460,7 +484,7 @@
 
   <div class="preview-modal" id="previewModal">
     <div class="preview-bar">
-      <div><strong>Preview Laporan (A4 Landscape)</strong> — Periksa logo, nama PT, foto evidence 1 baris, dan tanda tangan sebelum cetak.</div>
+      <div><strong>Preview Laporan (A4 Landscape - 1 Halaman)</strong> — 5 foto evident sejajar 1 baris per nopol.</div>
       <div style="display:flex; gap:8px;">
         <button type="button" class="btn-secondary" onclick="closePreview()">Kembali Edit</button>
         <button type="button" class="btn-success" onclick="window.print()">Cetak / Save PDF</button>
@@ -470,13 +494,16 @@
   </div>
 
   <script>
-    const STORAGE_KEY = 'daily_check_tlpg_cilacap_landscape_v3';
+    const STORAGE_KEY = 'daily_check_tlpg_cilacap_landscape_v6';
     const LOGO_KEY = 'daily_check_logos_v1';
+    const MAX_EVIDENT = 5;
 
     const defaultData = [
       { nopol: "R 9891 MF", transportir: "PT INSAN MULIA ENERGI" },
       { nopol: "B 9873 SEI", transportir: "PT TRANS MIGASINDO" },
-      { nopol: "AB 8238 DC", transportir: "PT LESTARI PELITA GRAHA" }
+      { nopol: "AB 8238 DC", transportir: "PT LESTARI PELITA GRAHA" },
+      { nopol: "", transportir: "" },
+      { nopol: "", transportir: "" }
     ];
 
     function applyLogoToDom(key, dataUrl) {
@@ -502,7 +529,7 @@
           mcEasy.style.display = 'block';
           document.getElementById('logoMcEasyFallback').style.display = 'none';
         };
-        mcEasy.src = 'assets/logo-mceasy.png';
+        mcEasy.src = 'aset/logo-mceasy.png';
       }
 
       if (!saved.logoPertamina) {
@@ -510,7 +537,7 @@
           pertamina.style.display = 'block';
           document.getElementById('logoPertaminaFallback').style.display = 'none';
         };
-        pertamina.src = 'assets/logo-patra.png';
+        pertamina.src = 'aset/logo-patra.png';
       }
     }
 
@@ -539,7 +566,7 @@
 
     function autoResize(el) {
       el.style.height = 'auto';
-      el.style.height = Math.max(el.scrollHeight, 34) + 'px';
+      el.style.height = Math.max(el.scrollHeight, 26) + 'px';
     }
 
     function setupSignaturePad(canvasId) {
@@ -549,8 +576,8 @@
 
       function resizeCanvas() {
         const rect = canvas.getBoundingClientRect();
-        canvas.width = rect.width || 260;
-        canvas.height = rect.height || 85;
+        canvas.width = rect.width || 230;
+        canvas.height = rect.height || 68;
         ctx.lineWidth = 2;
         ctx.lineCap = 'round';
         ctx.strokeStyle = '#111';
@@ -657,7 +684,7 @@
     }
 
     function resetForm() {
-      if (!confirm('Hapus semua data tersimpan dan kembalikan ke awal?')) return;
+      if (!confirm('Hapus semua data tersimpan dan kembalikan ke 5 baris awal?')) return;
       localStorage.removeItem(STORAGE_KEY);
       document.getElementById('tableBody').innerHTML = '';
       clearSignature('sigPadPetugas');
@@ -685,7 +712,7 @@
       row.innerHTML = `
         <td class="row-num"></td>
         <td><input type="text" class="nopol-input" value="${nopol}" placeholder="Nopol" oninput="saveData()"></td>
-        <td><textarea class="transportir-input" rows="2" placeholder="Nama PT / Transportir" oninput="autoResize(this); saveData();">${transportir}</textarea></td>
+        <td><input type="text" class="transportir-input" list="transportirList" value="${transportir}" placeholder="Pilih / ketik PT..." oninput="saveData()"></td>
         <td>${createStatusSelect(statuses[0])}</td>
         <td>${createStatusSelect(statuses[1])}</td>
         <td>${createStatusSelect(statuses[2])}</td>
@@ -702,6 +729,7 @@
               🖼️
               <input type="file" accept="image/*" multiple style="display:none;" onchange="addEvidentPhotos(event, this)">
             </label>
+            <span class="evident-counter">0/5</span>
           </div>
           <div class="evident-thumbs"></div>
         </td>
@@ -710,8 +738,13 @@
         </td>
       `;
       tbody.appendChild(row);
-      autoResize(row.querySelector('.transportir-input'));
       renumberAndSummarize();
+    }
+
+    function updateEvidentCounter(cell) {
+      const count = cell.querySelectorAll('.evident-thumbs .evident-item').length;
+      const counter = cell.querySelector('.evident-counter');
+      if (counter) counter.textContent = `${count}/${MAX_EVIDENT}`;
     }
 
     function compressImageFile(file, maxWidth = 1280, quality = 0.78) {
@@ -737,8 +770,18 @@
     }
 
     async function addEvidentPhotos(event, input) {
-      const files = Array.from(event.target.files);
-      const thumbs = input.closest('td').querySelector('.evident-thumbs');
+      const cell = input.closest('td');
+      const thumbs = cell.querySelector('.evident-thumbs');
+      const existing = thumbs.querySelectorAll('.evident-item').length;
+      const remaining = MAX_EVIDENT - existing;
+
+      if (remaining <= 0) {
+        alert('Maksimal 5 foto evident dalam 1 baris per nopol. Hapus salah satu foto dulu.');
+        event.target.value = "";
+        return;
+      }
+
+      const files = Array.from(event.target.files).slice(0, remaining);
 
       for (const file of files) {
         const dataUrl = await compressImageFile(file);
@@ -746,11 +789,19 @@
         item.className = 'evident-item';
         item.innerHTML = `
           <img src="${dataUrl}" alt="Evident">
-          <button type="button" class="evident-del" onclick="this.parentElement.remove()">×</button>
+          <button type="button" class="evident-del" onclick="removeEvidentItem(this)">×</button>
         `;
         thumbs.appendChild(item);
       }
+
+      updateEvidentCounter(cell);
       event.target.value = "";
+    }
+
+    function removeEvidentItem(btn) {
+      const cell = btn.closest('td');
+      btn.parentElement.remove();
+      updateEvidentCounter(cell);
     }
 
     function removeRow(btn) {
@@ -812,6 +863,8 @@
           target.replaceWith(div);
         }
       });
+
+      clone.querySelectorAll('.evident-counter').forEach(el => el.remove());
 
       const origPads = ['sigPadPetugas', 'sigPadLead'];
       const clonePads = clone.querySelectorAll('canvas.sig-pad');
